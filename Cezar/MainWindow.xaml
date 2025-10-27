@@ -1,0 +1,41 @@
+﻿<Window x:Class="Cezar.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Szyfr Cezara" Height="300" Width="450" Background="CadetBlue"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="15">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="80"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Foreground="white" Grid.Row="0" Grid.Column="0">Podaj Wartość Klucza</TextBlock>
+        <TextBox Grid.Column="0" Width="100" Height="20" x:Name="KeyTextBox" Grid.RowSpan="2"/>
+
+        <TextBlock Grid.Row="2" Grid.Column="0" Foreground="White">Podaj tekst</TextBlock>
+        <TextBox Grid.Row="3" Grid.Column="0" TextWrapping="wrap" Background="white" Grid.RowSpan="3" x:Name="InputText" TextChanged="InputText_TextChanged"></TextBox>
+
+        <Button Background="LightBlue" Content="Zaszyfruj" Width="60" Grid.Row="4" Grid.Column="1"
+                FontSize="10" Height="20" Click="Encrypt_Click"></Button>
+
+        <TextBlock Grid.Row="0" Grid.Column="2" Foreground="white">Tekst Szyfrowany</TextBlock>
+        <TextBlock x:Name="OutputText" TextWrapping="wrap" Grid.Row="1" Grid.Column="2" Grid.RowSpan="4"  Background="CadetBlue"></TextBlock>
+
+        <Border CornerRadius="6" BorderThickness="2" BorderBrush="White"
+                Grid.Column="2" Grid.Row="1" Grid.RowSpan="4"></Border>
+
+        <Button Background="LightBlue" Grid.Row="6" Grid.Column="2" Height="25"
+                Content="Zapisz szyfr w pliku" VerticalAlignment="Bottom"></Button>
+    </Grid>
+</Window>

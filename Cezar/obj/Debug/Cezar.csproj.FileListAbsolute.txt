@@ -1,0 +1,15 @@
+C:\Users\okaminski\source\repos\Cezar\Cezar\obj\Debug\Cezar.csproj.AssemblyReference.cache
+C:\Users\okaminski\source\repos\Cezar\Cezar\obj\Debug\MainWindow.baml
+C:\Users\okaminski\source\repos\Cezar\Cezar\obj\Debug\MainWindow.g.cs
+C:\Users\okaminski\source\repos\Cezar\Cezar\obj\Debug\App.g.cs
+C:\Users\okaminski\source\repos\Cezar\Cezar\obj\Debug\Cezar_MarkupCompile.cache
+C:\Users\okaminski\source\repos\Cezar\Cezar\obj\Debug\Cezar.g.resources
+C:\Users\okaminski\source\repos\Cezar\Cezar\obj\Debug\Cezar.Properties.Resources.resources
+C:\Users\okaminski\source\repos\Cezar\Cezar\obj\Debug\Cezar.csproj.GenerateResource.cache
+C:\Users\okaminski\source\repos\Cezar\Cezar\obj\Debug\Cezar.csproj.CoreCompileInputs.cache
+C:\Users\okaminski\source\repos\Cezar\Cezar\bin\Debug\Cezar.exe.config
+C:\Users\okaminski\source\repos\Cezar\Cezar\bin\Debug\Cezar.exe
+C:\Users\okaminski\source\repos\Cezar\Cezar\bin\Debug\Cezar.pdb
+C:\Users\okaminski\source\repos\Cezar\Cezar\obj\Debug\Cezar.exe
+C:\Users\okaminski\source\repos\Cezar\Cezar\obj\Debug\Cezar.pdb
+C:\Users\okaminski\source\repos\Cezar\Cezar\obj\Debug\Cezar.exe.config
